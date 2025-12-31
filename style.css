@@ -1,0 +1,67 @@
+/* Reset some defaults */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Tahoma', sans-serif;
+    background: #1a1a1a; /* deep black for contrast */
+    color: #fff; /* default text color */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Main heading */
+h1 {
+    color: #8B0000; /* wine red */
+    font-size: 3rem;
+    text-align: center;
+    margin-top: 40px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+
+/* Subtitle */
+.subtitle {
+    color: #e0cfcf; /* soft warm off-white */
+    font-size: 1.2rem;
+    margin: 10px 0 30px;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Card container */
+.card {
+    background: linear-gradient(145deg, #4b0000, #1a0000); /* dark wine gradient */
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+    padding: 30px;
+    max-width: 600px;
+    text-align: center;
+    line-height: 1.6;
+    font-size: 1.1rem;
+    color: #f5e6e6; /* light pinkish cream for readability */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card hover effect for a subtle pop */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.8);
+}
+
+/* Paragraph inside the card */
+.card p {
+    margin: 0;
+}
+
+/* Responsive for small screens */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2.2rem;
+    }
+    .card {
+        padding: 20px;
+        font-size: 1rem;
+    }
+}
